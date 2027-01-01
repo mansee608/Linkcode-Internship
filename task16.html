@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hexashop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 230px 230px;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .box {
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            background-color: gray;
+            background-blend-mode: multiply;
+        }
+
+        .box1 {
+            grid-column-start: 1;
+            grid-column-end: 2;
+
+            grid-row-start: 1;
+            grid-row-end: 3;
+
+            background-image: url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900");
+        }
+
+        .box2 {
+            grid-column-start: 2;
+            grid-column-end: 3;
+
+            grid-row-start: 1;
+            grid-row-end: 2;
+
+            background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600");
+        }
+
+        .box3 {
+            grid-column-start: 3;
+            grid-column-end: 4;
+
+            grid-row-start: 1;
+            grid-row-end: 2;
+
+            background-image: url("https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600");
+        }
+
+        .box4 {
+            grid-column-start: 2;
+            grid-column-end: 3;
+
+            grid-row-start: 2;
+            grid-row-end: 3;
+
+            background-image: url("https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=600");
+        }
+
+        .box5 {
+            grid-column-start: 3;
+            grid-column-end: 4;
+
+            grid-row-start: 2;
+            grid-row-end: 3;
+
+            background-image: url("https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600");
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin: 10px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: transparent;
+            color: white;
+            border: 1px solid white;
+            margin-top: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            HEXASHOP
+            <p>ONLINE SHOPPING</p>
+        </div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Men's</a></li>
+            <li><a href="#">Women's</a></li>
+            <li><a href="#">Kid's</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Explore</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <div class="box box1">
+            <h1>We Are Hexashop</h1>
+            <p>Awesome, clean & creative HTML5 Template</p>
+            <button>Purchase Now!</button>
+        </div>
+
+        <div class="box box2">
+            <h2>Women</h2>
+            <p>Best Clothes For Women</p>
+        </div>
+
+        <div class="box box3">
+            <h2>Men</h2>
+            <p>Best Clothes For Men</p>
+        </div>
+
+        <div class="box box4">
+            <h2>Kids</h2>
+            <p>Best Clothes For Kids</p>
+        </div>
+
+        <div class="box box5">
+            <h2>Accessories</h2>
+            <p>Best Trend Accessories</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
