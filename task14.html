@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Hover Effects</title>
+
+    <style>
+        body {
+    font-family: Arial;
+    background: linear-gradient(to right, #74ebd5, #acb6e5, #a8e063);
+    padding: 30px;
+}
+
+        h1 {
+            text-align: center;
+            color: darkgreen;
+            font-size: 40px;
+            margin-bottom: 60px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .card h2 {
+            color: darkgreen;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: gray;
+        }
+
+        /* Shadow Effect */
+        .card1:hover {
+            box-shadow: 5px 5px 15px gray;
+        }
+
+        /* Move Up Effect */
+        .card2:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Rotate Effect */
+        .card3:hover {
+            transform: rotate(3deg);
+        }
+
+        /* Shrink Effect */
+        .card4:hover {
+            transform: scale(0.9);
+        }
+
+        /* Grow Effect */
+        .card5:hover {
+            transform: scale(1.1);
+        }
+
+        /* Border Effect */
+        .card6:hover {
+            border: 2px solid darkgreen;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Card Hover Effects</h1>
+
+    <div class="container">
+
+        <div class="card card1">
+            <h2>Shadow</h2>
+            <p>Hover over me</p>
+        </div>
+
+        <div class="card card2">
+            <h2>Move Up</h2>
+            <p>Hover over me</p>
+        </div>
+
+        <div class="card card3">
+            <h2>Rotate</h2>
+            <p>Hover over me</p>
+        </div>
+
+        <div class="card card4">
+            <h2>Shrink</h2>
+            <p>Hover over me</p>
+        </div>
+
+        <div class="card card5">
+            <h2>Grow</h2>
+            <p>Hover over me</p>
+        </div>
+
+        <div class="card card6">
+            <h2>Border</h2>
+            <p>Hover over me</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
