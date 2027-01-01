@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    
+   #a {
+    height : 500px;
+    width : 500px;
+    position: relative;
+    top: 300px;
+    left:300px;
+    border : 1px solid black;
+    border-radius: 50%;
+    background-color: yellow;
+}
+
+#b{
+    height : 128px;
+    width : 88px;
+     position: relative;
+    top: 92px;
+    left:300px;
+    border : 1px solid black;
+    border-radius: 50%;
+     background-color: white;
+}
+#c{
+    height : 128px;
+    width : 88px;
+     position: relative;
+    top: -36px;
+    left:114px;
+    border : 1px solid black;
+    border-radius: 50%;
+     background-color: white;
+}
+
+#mouth{
+   
+    height : 125px;
+    width : 104px;
+    position: relative;
+    top: 40px;
+    left:203px;
+    border : 1px solid black;
+    border-radius: 50%;
+    background-color: rgb(147, 24, 24);
+    animation : mouth infinite 1s ;
+}
+#eyebrow1{
+    height : 12px;
+    width : 85px;
+    position : relative;
+     top : -323px;
+     left: 111px;
+    border : 1px solid black;
+    border-radius: 70%;
+    background-color: rgb(147, 24, 24);
+    animation : box infinite 1s ;
+    position : realtive;
+    top : -323px;
+}
+
+#eyebrows2{
+    height : 12px;
+    width : 85px;
+    position : relative;
+     top : -337px;
+     left: 302px;
+    border : 1px solid black;
+    border-radius: 70%;
+    background-color: rgb(147, 24, 24);
+    animation : box2 infinite 1s ;
+    position : realtive;
+    top : -337;
+   
+}
+#blackball1{
+    height : 50px;
+    width : 50px;
+    position : relative;
+     top : -278px;
+     left: 302px;
+    border : 1px solid black;
+    border-radius: 70%;
+    background-color: black;
+    animation : eyes infinite 1s alternate;
+    position : relative;
+
+}
+
+#blackball2{
+    height : 50px;
+    width : 50px;
+    position : relative;
+     top : -327px;
+     left: 115px;
+    border : 1px solid black;
+    border-radius: 70%;
+    background-color: black;
+    animation : eyes2 infinite 1s alternate;
+    position : relative;
+}
+
+@Keyframes box{
+    0%{
+        top: -337px;
+    }
+    100%{
+         top : -314px;
+    }
+}
+
+@Keyframes box2{
+    0%{
+        top: -340px;
+    }
+    100%{
+         top : -330px;
+    }
+}
+
+@keyframes eyes{
+    0%{
+        left: 302px;
+    }
+    100%{
+        left:330px;
+    }
+}
+@keyframes eyes2{
+    0%{
+        left: 115px;
+    }
+    100%{
+        left:135px;
+    }
+}
+
+@keyframes mouth{
+    0%{
+        transform: scaleY(2);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+
+    </style>
+</head>
+<body>
+ 
+
+    <div  id="a">   
+        <div id = "b"></div> 
+        <div id ="c"></div>
+        <div id ="mouth"></div>
+        <div id ="eyebrow1"></div>
+         <div id ="eyebrows2"></div>
+         <div id="blackball1"></div>
+         <div id="blackball2"></div>
+        </div>
+    </div>
+</body>
+</html>
