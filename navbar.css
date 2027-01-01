@@ -1,0 +1,58 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 120px;
+    background-color: rgb(102, 102, 177);
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    border-radius: 30px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    color: white;
+    font-size: large;
+    text-decoration: none;
+}
+
+.search {
+    height: 50px;
+    width: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+}
