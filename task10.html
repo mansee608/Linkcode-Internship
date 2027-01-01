@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Netflix Homepage</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: black;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100%;
+
+            background-image: linear-gradient(rgba(0,0,0,0.65),
+            rgba(0,0,0,0.75)),
+            url("https://shreya-asthana.github.io/Netflix_clone/netflix-poster.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 7%;
+        }
+
+        .logo {
+            color: #e50914;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .buttons button {
+            padding: 8px 15px;
+            color: white;
+            background-color: transparent;
+            border: 1px solid white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .buttons .signin {
+            background-color: #e50914;
+            border: none;
+        }
+
+        /* Main Content */
+        .content {
+            height: 75%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .content h3 {
+            font-size: 20px;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .content p {
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Email Section */
+        .email {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .email input {
+            width: 350px;
+            padding: 18px;
+            font-size: 15px;
+            background-color: rgba(0,0,0,0.5);
+            border: 1px solid gray;
+            color: white;
+        }
+
+        .email button {
+            padding: 15px 25px;
+            background-color: #e50914;
+            color: white;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav>
+
+            <h1 class="logo">NETFLIX</h1>
+
+            <div class="buttons">
+                <button>English ▼</button>
+                <button class="signin">Sign In</button>
+            </div>
+
+        </nav>
+
+        <div class="content">
+
+            <h1>
+                Unlimited movies, TV<br>
+                shows and more.
+            </h1>
+
+            <h3>Watch anywhere. Cancel anytime.</h3>
+
+            <p>
+                Ready to watch? Enter your email to create or restart your membership.
+            </p>
+
+            <div class="email">
+
+                <input type="email" placeholder="Email address">
+
+                <button>Get Started ❯</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
